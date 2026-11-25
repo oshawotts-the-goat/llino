@@ -1,0 +1,205 @@
+::-webkit-scrollbar {
+  width: 15px;
+}
+
+::-webkit-scrollbar-track {
+  background: #ff6e61;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #f8942a;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #cc5247;
+}
+
+:root {
+  --background: #ffcd75;
+  --text: #542c27;
+  --accent: #e95d48;
+  --box: rgba(255, 244, 183, 0.82);
+  --shadow: rgba(117, 48, 34, 0.3);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  color: var(--text);
+  text-align: center;
+  font-family: Georgia, "Times New Roman", serif;
+  background:
+    var(--background)
+    url("https://i.pinimg.com/736x/16/42/55/16425552c348e5b05c08b685a3de83fb.jpg")
+    repeat fixed;
+  transition: 2s ease;
+}
+
+.page-home {
+  --background: #ffcd75;
+}
+
+.page-about {
+  --background: #ffd780;
+  --accent: #e95d48;
+}
+
+.page-works {
+  --background: #d99b61;
+  --text: #432321;
+  --accent: #a64138;
+  --box: rgba(231, 190, 125, 0.78);
+}
+
+.page-stories {
+  --background: #9a6c59;
+  --text: #e8c6a7;
+  --accent: #a64138;
+  --box: rgba(54, 29, 30, 0.72);
+  filter: saturate(0.7);
+}
+
+.page-interests {
+  --background: #604b4b;
+  --text: #e8c6a7;
+  --accent: #c7594b;
+  --box: rgba(30, 20, 25, 0.82);
+  filter: saturate(0.55) contrast(1.05);
+}
+
+.page-special {
+  --background: #241b22;
+  --text: #c89d91;
+  --accent: #8b252b;
+  --box: rgba(14, 10, 15, 0.9);
+  filter: saturate(0.4) contrast(1.15);
+}
+
+.page-contacts {
+  --background: #050505;
+  --text: #9c7771;
+  --accent: #5e1118;
+  --box: rgba(5, 5, 5, 0.94);
+
+  background-image:
+    radial-gradient(circle, rgba(94, 17, 24, 0.16), transparent 60%),
+    linear-gradient(rgba(0, 0, 0, 0.94), rgba(0, 0, 0, 0.94));
+
+  filter: grayscale(0.35) contrast(1.25);
+}
+
+.hero {
+  padding: 110px 20px 70px;
+}
+
+.warning {
+  min-height: 35px;
+  margin: 0;
+  color: var(--accent);
+  font-size: 1.4rem;
+  font-weight: bold;
+  letter-spacing: 5px;
+}
+
+#glitchName,
+#footerName {
+  display: inline-block;
+  min-width: 75px;
+  font-family: monospace;
+}
+
+h1 {
+  margin: 10px 0;
+  font-size: clamp(2.5rem, 8vw, 6rem);
+  font-weight: normal;
+  letter-spacing: 8px;
+  text-shadow: 3px 3px var(--shadow);
+}
+
+.subtitle {
+  font-size: 1.3rem;
+  font-style: italic;
+}
+
+#visitorMessage {
+  margin-top: 35px;
+  color: var(--accent);
+}
+
+.box {
+  width: min(90%, 850px);
+  margin: 25px auto;
+  padding: 22px;
+  border: 2px solid var(--accent);
+  background: var(--box);
+  box-shadow: 8px 8px var(--shadow);
+}
+
+.boxcontent {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.link {
+  padding: 12px 18px;
+  color: var(--text);
+  border: 1px solid var(--accent);
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.link:hover {
+  color: white;
+  background: var(--accent);
+  transform: rotate(-3deg) scale(1.08);
+}
+
+.page-content {
+  min-height: 190px;
+  line-height: 1.8;
+  font-size: 1.1rem;
+}
+
+.hint {
+  color: var(--accent);
+  font-style: italic;
+}
+
+.flower-field {
+  padding: 50px 20px;
+  color: var(--accent);
+  font-size: 2rem;
+  word-spacing: 25px;
+}
+
+footer {
+  padding: 40px 20px;
+  color: var(--accent);
+}
+
+@media (max-width: 600px) {
+  h1 {
+    letter-spacing: 3px;
+  }
+
+  .warning {
+    font-size: 1rem;
+    letter-spacing: 3px;
+  }
+
+  .box {
+    width: 88%;
+  }
+}
