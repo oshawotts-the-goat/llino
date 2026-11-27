@@ -1,4 +1,5 @@
 const glitchName = document.getElementById("glitchName");
+const sonaName = document.getElementById("sonaName");
 const footerName = document.getElementById("footerName");
 
 const glitchNames = [
@@ -32,6 +33,10 @@ function replaceGlitchName() {
     glitchName.textContent = glitchNames[currentName];
   }
 
+  if (sonaName) {
+    sonaName.textContent = glitchNames [currentName];
+  }
+  
   if (footerName) {
     footerName.textContent = glitchNames[currentName];
   }
