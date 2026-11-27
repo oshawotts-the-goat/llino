@@ -2,10 +2,10 @@ const glitchName = document.getElementById("glitchName");
 const footerName = document.getElementById("footerName");
 
 const glitchNames = [
-  "Llino",
+  "L!in0",
   "Xlino",
   "L7ino",
-  "Ll1no",
+  "Am0n",
   "LliXo",
   "LlØno",
   "L#ino",
