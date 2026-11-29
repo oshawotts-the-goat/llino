@@ -38,11 +38,17 @@ body {
   color: var(--text);
   text-align: center;
   font-family: Georgia, "Times New Roman", serif;
-  background:
-    var(--background)
-    url("https://i.pinimg.com/736x/16/42/55/16425552c348e5b05c08b685a3de83fb.jpg")
-    repeat fixed;
-  transition: 2s ease;
+ 
+ background-color: var(--background):
+ background-image: url("");
+background-repeat: no-repeat;
+background-position: center center;
+background-size: cover;
+background-attachment: fixed;
+
+transition: 2s ease;
+ url("https://i.pinimg.com/736x/16/42/55/16425552c348e5b05c08b685a3de83fb.jpg")
+    
 }
 
 .page-home {
