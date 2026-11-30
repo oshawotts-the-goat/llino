@@ -120,6 +120,30 @@ body {
   filter: grayscale(0.35) contrast(1.25);
 }
 
+div.scroll-container {
+  background-color: #ffcd75;
+  overflow-x: auto;
+  white-space: nowrap;
+  padding: 10px;
+}
+
+div.scroll-container img {
+  display: inline-block;
+  width: auto;
+  height: 250px;
+  margin-right: 10px;
+  border-radius: 5px;
+  box-shadow: 4px 4px var(--shadow);
+}
+
+div.scroll-container video{
+    display: inline-block;
+    width: auto;
+    height: 250px;
+    margin-right: 10px;
+    border-radius: 5px;
+    box-shadow: 4px 4px var(--shadow);
+  }
 
 .hero {
   padding: 110px 20px 70px;
