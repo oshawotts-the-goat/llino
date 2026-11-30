@@ -229,6 +229,15 @@ h1 {
   font-size: 1.1rem;
 }
 
+.page-content iframe {
+  display: block;
+  width: 100%;
+  height: 400px;
+  min-height: 200px;
+  border: none;
+  margin: 20px auto;
+}
+
 
 .hint {
   color: var(--accent);
